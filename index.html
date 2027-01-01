@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Melt & Mellow | Handmade cheesecakes and chocolates in Nigdi, Pune</title>
+<meta name="description" content="Handmade cheesecakes, celebration cakes and chocolates by Shareena Nadar in Nigdi, Pune. Choose your flavour and order on Instagram @bymeltandmellow.">
+<meta name="theme-color" content="#3D1D11">
+<meta property="og:title" content="Melt & Mellow">
+<meta property="og:description" content="Handmade cheesecakes and chocolates in Nigdi, Pune. Order on Instagram.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grahanfoundation.github.io/melt-and-mellow/">
+<meta property="og:image" content="https://grahanfoundation.github.io/melt-and-mellow/share.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"Young Serif";src:url(young-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:400;src:url(figtree-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:600;src:url(figtree-600.woff2) format("woff2");font-display:swap}
+:root{--cocoa:#3D1D11;--milk:#FBECDD;--berry:#A3123F;--blush:#F7B9A8;--foil:#F0C23B;--soft:#7A4630}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font:400 1.0625rem/1.55 Figtree,system-ui,sans-serif;background:var(--milk);color:var(--cocoa);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--foil);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1.0625rem/1.2 Figtree,sans-serif;text-decoration:none;text-align:center;padding:17px 28px;border-radius:99px;background:var(--foil);color:var(--cocoa)}
+.btn:hover{background:#FFD65C}
+
+.hero{background:var(--cocoa);color:var(--milk)}
+.hero .text{padding:32px 20px 40px}
+.brand{font-size:1.35rem;margin-bottom:44px}
+h1{font-size:clamp(2.7rem,12vw,5.2rem);margin-bottom:20px}
+.hero p{font-size:1.15rem;max-width:30ch;margin-bottom:28px;color:#F3D9C6}
+.photo{position:relative;overflow:hidden}
+.photo img{width:100%;height:min(118vw,620px);object-fit:cover}
+.photo svg{position:absolute;left:0;top:-1px;width:100%;height:230px}
+@media(min-width:860px){
+ .hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:min(88vh,820px)}
+ .hero .text{padding:44px 56px 64px max(40px,calc((100vw - 1120px)/2));display:flex;flex-direction:column;align-items:flex-start}
+ .hero .brand{margin-bottom:auto}.hero h1{margin-top:48px;font-size:clamp(3.4rem,5.6vw,5.4rem)}
+ .photo img{position:absolute;inset:0;height:100%}
+}
+
+.order{padding:72px 0 80px}
+.order h2,.cake h2,.maker h2{font-size:clamp(2.1rem,7vw,3.4rem)}
+.order .lead{max-width:46ch;margin:14px 0 28px;color:var(--soft)}
+fieldset{border:0;padding:0;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:12px}
+input[type=radio]{position:absolute;opacity:0;pointer-events:none}
+.kind{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.kind label,.small label{cursor:pointer;padding:12px 20px;border:2px solid var(--cocoa);border-radius:99px;font-weight:600;line-height:1.2}
+.kind input:checked+label,.small input:checked+label{background:var(--cocoa);color:var(--milk)}
+input:focus-visible+label{outline:3px solid var(--berry);outline-offset:3px}
+.pick{display:grid;gap:28px}
+.pick .shot{align-self:start;position:relative}
+.shot img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px}
+.names label{display:block;cursor:pointer;font-family:"Young Serif",Georgia,serif;font-size:clamp(2.2rem,10vw,3.7rem);line-height:1.18;color:#A87459;transition:color .15s}
+.names label:hover{color:var(--soft)}
+.names input:checked+label{color:var(--berry)}
+.small{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}.small legend{float:left;width:100%}
+.note{background:#fff;border-radius:22px 22px 22px 6px;padding:20px 22px;margin:36px 0 16px;max-width:560px;font-size:1.1rem}
+.status{min-height:1.6em;margin-top:12px;color:var(--soft)}
+@media(min-width:860px){.pick{grid-template-columns:minmax(0,460px) 1fr;gap:64px}.order{padding:110px 0}}
+
+.cake{background:var(--berry);color:#FFF1EA}
+.cake .in{display:grid}
+.cake .copy{padding:56px 20px}.cake p{max-width:42ch;margin:16px 0 26px;font-size:1.1rem}
+.cake img{width:100%;height:100%;max-height:640px;object-fit:cover}
+@media(min-width:860px){.cake .in{grid-template-columns:1fr 1.05fr;align-items:center}.cake .copy{padding:60px 56px 60px max(40px,calc((100vw - 1120px)/2))}}
+
+.maker{padding:76px 0 84px}.maker .wrap{display:grid;gap:32px;justify-items:center;text-align:center}
+.maker img{width:min(340px,78vw);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent) intersect,linear-gradient(transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent) intersect,linear-gradient(transparent,#000 8%,#000 92%,transparent)}
+.maker p{max-width:44ch;margin:14px auto 26px;font-size:1.1rem}
+@media(min-width:860px){.maker .wrap{grid-template-columns:400px 1fr;justify-items:start;text-align:left;align-items:center;gap:72px}.maker img{width:400px}.maker p{margin-inline:0}}
+
+footer{background:var(--cocoa);color:#F3D9C6;padding:44px 0 52px}
+footer .wrap{display:grid;gap:26px}
+footer .serif{font-size:1.5rem;color:var(--milk);margin-bottom:8px}
+footer a{text-underline-offset:4px}
+footer b{font-weight:600;color:var(--foil)}
+@media(min-width:860px){footer .wrap{grid-template-columns:1fr 1fr}footer .hk{text-align:right}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="text">
+  <div class="brand serif">Melt & Mellow</div>
+  <h1>Cheesecake, made by hand in Nigdi</h1>
+  <p>Six flavours of cheesecake, big celebration cakes and homemade chocolates.</p>
+  <a class="btn" href="#order">Choose your flavour</a>
+ </div>
+ <div class="photo"><img src="hero.jpg" width="1000" height="1147" alt="A whole cheesecake topped with strawberries on one side and blueberries on the other"><svg viewBox="0 0 1000 230" preserveAspectRatio="none" aria-hidden="true"><path id="drip" fill="#3D1D11"/></svg></div>
+</header>
+
+<main>
+<section class="order" id="order"><div class="wrap">
+ <h2>What are you craving?</h2>
+ <p class="lead">Tap what you want. We write the message, and you send it to us on Instagram. We reply with the price and when it can be ready.</p>
+ <form id="f">
+  <fieldset class="kind"><legend style="float:left;width:100%">I want</legend>
+   <input type="radio" name="kind" id="k1" value="cheesecake" checked><label for="k1">Cheesecake</label>
+   <input type="radio" name="kind" id="k2" value="celebration cake"><label for="k2">Celebration cake</label>
+   <input type="radio" name="kind" id="k3" value="chocolates"><label for="k3">Chocolates</label>
+  </fieldset>
+  <div class="pick">
+   <div class="shot"><img id="shot" src="blueberry.jpg" width="800" height="800" alt="Blueberry cheesecake"></div>
+   <div>
+    <fieldset class="names" id="fl"><legend>Flavour</legend></fieldset>
+    <div id="ch" hidden>
+     <fieldset class="names" id="va"><legend>Variety</legend></fieldset><br>
+     <fieldset class="small" id="ba"><legend>Chocolate</legend></fieldset>
+     <fieldset class="small" id="sw"><legend>Sweetness</legend></fieldset>
+    </div>
+    <div class="note" id="note" aria-live="polite"></div>
+    <button class="btn" type="submit">Copy message and open Instagram</button>
+    <div class="status" id="st" role="status"></div>
+   </div>
+  </div>
+ </form>
+</div></section>
+
+<section class="cake"><div class="in">
+ <div class="copy"><h2>Big cakes for big days</h2><p>Birthdays, anniversaries, or just because. Celebration cakes come in blueberry, strawberry, chocolate, Biscoff, KitKat and brownie.</p><a class="btn" href="#order" data-kind="k2">Plan a celebration cake</a></div>
+ <img src="cake.jpg" width="1000" height="1186" loading="lazy" alt="A chocolate cake ringed with KitKat fingers and tied with a red ribbon">
+</div></section>
+
+<section class="maker"><div class="wrap">
+ <img src="logo.jpg" width="700" height="700" loading="lazy" alt="Melt & Mellow logo: a baker decorating a cake">
+ <div><h2>Made by Shareena Nadar</h2><p>Every cheesecake and chocolate is handmade in Nigdi, Pune. Made with love. Melted with joy.</p><a class="btn" href="https://www.instagram.com/bymeltandmellow/" target="_blank" rel="noopener">See more on Instagram</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div><div class="serif">Melt & Mellow</div>Nigdi, Pune<br><a href="https://www.instagram.com/bymeltandmellow/" target="_blank" rel="noopener">@bymeltandmellow</a></div>
+ <div class="hk">Powered by <b>Project Hirkani</b><br><a href="https://www.instagram.com/projecthirkani/" target="_blank" rel="noopener">@projecthirkani</a><br>Free websites, videos and banners for businesses run by women</div>
+</div></footer>
+
+<script>
+const $=i=>document.getElementById(i);
+const F=[['Blueberry','blueberry'],['Strawberry','strawberry'],['Chocolate','chocolate'],['Biscoff','biscoff'],['KitKat','kitkat'],['Brownie','brownie']];
+const add=(box,name,list)=>$(box).insertAdjacentHTML('beforeend',list.map((v,i)=>`<input type="radio" name="${name}" id="${name}${i}" value="${v}"${i?'':' checked'}><label for="${name}${i}">${v}</label>`).join(''));
+add('fl','flavour',F.map(x=>x[0]));add('va','variety',['Fruit & nut','Jelly','Plain','Cracker']);add('ba','base',['White','Milk','Dark']);add('sw','sweet',['With sweetness','No added sweetness']);
+const val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+let msg='';
+function update(){
+ const k=val('kind'),c=k==='chocolates';$('ch').hidden=!c;$('fl').hidden=c;$('st').textContent='';
+ const f=F.find(x=>x[0]===val('flavour'));
+ msg=c?`Hi Shareena! I'd like to order ${val('base').toLowerCase()} chocolates, ${val('variety').toLowerCase()}, ${val('sweet').toLowerCase()}. What's the price, and when can I get them?`
+      :`Hi Shareena! I'd like to order a ${f[0]} ${k}. What's the price, and when can I get it?`;
+ $('note').textContent=msg;
+ const s=c?['chocolates','Homemade dark chocolates in bar, heart and flower shapes']:[f[1],f[1]==='biscoff'?'Biscoff biscuits and crumbs':f[0]+' cheesecake in a tub'];
+ if(!$('shot').src.endsWith(s[0]+'.jpg')){$('shot').src=`${s[0]}.jpg`;$('shot').alt=s[1]}
+}
+$('f').addEventListener('change',update);
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ const done=()=>{$('st').textContent='Message copied. Paste it in the Instagram chat and send.'},no=()=>{$('st').textContent='Press and hold the message above to copy it, then paste it in the chat.'};
+ try{navigator.clipboard.writeText(msg).then(done,no)}catch(_){no()}
+ window.open('https://ig.me/m/bymeltandmellow','_blank','noopener')});
+document.querySelectorAll('[data-kind]').forEach(a=>a.addEventListener('click',()=>{$(a.dataset.kind).checked=true;update()}));
+update();
+const D=[70,34,118,52,150,40,92,30,128,58];
+function drip(){const k=matchMedia('(prefers-reduced-motion:reduce)').matches?1:.75+Math.min(.5,scrollY/900),n=D.length,W=1000/n,r=W*.31,g=(W-2*r)/2;let d='M0 0H1000V14';
+ for(let i=n-1;i>=0;i--){const x=(i+.5)*W,l=14+r+D[i]*k;d+=`A${g} ${g} 0 0 0 ${x+r} ${14+g}V${l}A${r} ${r} 0 0 1 ${x-r} ${l}V${14+g}A${g} ${g} 0 0 0 ${i*W} 14`}
+ $('drip').setAttribute('d',d+'Z')}
+drip();addEventListener('scroll',()=>requestAnimationFrame(drip),{passive:true});
+</script>
+</body>
+</html>
